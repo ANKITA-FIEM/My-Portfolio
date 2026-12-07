@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio Website</title>
+    <meta name="description" content="Ankita Bhattacharjee, UI/UX Designer for mobile and web, based in Bangalore.">
+    <title>Ankita Bhattacharjee | UI/UX Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/f1ed94d7a6.js" crossorigin="anonymous"></script>
 </head>
@@ -12,112 +16,158 @@
 <div id="header">
     <div class="container">
         <nav>
-            <img src="images/logo.png" class="logo">
+            <a href="#header"><img src="images/logo.png" class="logo" alt="My Portfolio"></a>
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Portfolio</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
         <div class="header-text">
-            <p>UI/UX Designer</p>
-            <h1>Hi, I'm <span>Ankita</span><br>Bhattacharjee<br>From Kolkata</h1>
-        </div>
-     </div>
-</div>
-
-<div id ="about">
-    <div class="container">
-        <div class="row">
-            <div class="about-col-1">
-                <img src="images/user.jpg">
-            </div>
-            <div class="about-col-2">
-                <h1 class="sub-title">About Me</h1>
-                <p>Holding bachelor degree in Electronics and Communication Engineering. 
-                   Having knowledge on software testing & verious languages. Self-motivated 
-                   and hardworking engineer seeking for an opportunity to work in a challenging 
-                   environment to prove my skills and utilize my knowledge & intelligence in 
-                   the growth of the organization.</p>  
-
-                   <div class="tab-titles">
-                        <p class="tab_links active-links" onclick="opentab('skills')">Skills</p>
-                        <p class="tab_links" onclick="opentab('experience')">Experience</p>
-                        <p class="tab_links" onclick="opentab('education')">Education</p>
-                   </div>
-                   <div class="tab-contents active-tab" id="skills">
-                        <ul>
-                            <li><span>UI/UX</span><br>Designing Web interfaces</li>
-                            <li><span>Selenium</span><br>Automation in software testing</li>
-                            <li><span>SQL</span><br>Development of Databases</li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="experience">
-                        <ul>
-                            <li><span>2024 - 2025</span><br>QC&QA,Processing Engineer<br>at Dexgreen India pvt ltd</li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="education">
-                        <ul>
-                            <li><span>2021 - 2024</span><br>Btech on Electronics and Communication Engineering</li>
-                            <li><span>2018 - 2021</span><br>Diploma in Electronic and Telecommunication Engineering</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>  
-        </div>
-    </div>   
-</div>
-
-<div id="services">
-    <div class="container">
-        <h1 class="sub-title">My Services</h1>
-        <div class="services-list">
-            <div>
-                <i class="fa-brands fa-python"></i>
-                <h2>Software Testing</h2>
-                <p>Work on Selenium using Python.</p>
-                      
-            </div>
-            <div>
-                <i class="fa-solid fa-database"></i>
-                <h2>SQL</h2>
-                <p>Handeling Databases.</p>
-                      
+            <p>UI/UX Designer &middot; Mobile &amp; Web</p>
+            <h1>Hi, I'm <span>Ankita</span><br>Bhattacharjee</h1>
+            <h3><i class="fa-solid fa-location-dot"></i> Based in Bangalore, India</h3>
+            <div class="header-cta">
+                <a href="#portfolio" class="btn btn2">View my work</a>
+                <a href="https://www.behance.net/ankitabhattac10" target="_blank" rel="noopener" class="btn btn-outline">Behance</a>
             </div>
         </div>
     </div>
 </div>
 
-<div id="potfolio">
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/about.jpg" alt="Ankita Bhattacharjee">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I'm a UI/UX designer moving from analytics and engineering into product design,
+                   with three end-to-end Figma projects: a furniture e-commerce app case study, a travel
+                   mobile app and a responsive juice-bar website. At Slice, I worked daily with customer
+                   behaviour and feedback data to find pain points, and my QA background gives me a sharp
+                   eye for broken flows and inconsistent behaviour. I'm comfortable with HTML and CSS, so my
+                   designs stay practical to build and easy to hand off to developers.</p>
+
+                <div class="tab-titles">
+                    <p class="tab_links active-links" onclick="opentab('skills')">Skills</p>
+                    <p class="tab_links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab_links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UX/UI</span><br>Wireframing, prototyping, user flows, high-fidelity UI</li>
+                        <li><span>Design Systems</span><br>Reusable components, visual consistency, responsive design</li>
+                        <li><span>Research &amp; Writing</span><br>User research basics, usability principles, case study writing</li>
+                        <li><span>Tools</span><br>Figma, Behance, HTML, CSS, Claude</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>Jan 2026 - Oct 2026</span><br>Customer Analyst at Slice, Bengaluru<br>
+                            <small>Analysed customer behaviour, transaction and feedback data to find pain points, and turned insights into recommendations for product and support teams.</small></li>
+                        <li><span>May 2024 - Sep 2025</span><br>Graduate Engineer Trainee at Dexgreen India Pvt. Ltd., Pune<br>
+                            <small>Managed the assembly and production line and its testing; handled quality assurance, control and process audits.</small></li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2024 &middot; CGPA 8.28 / 10</span><br>B.Tech, Electronics and Communication<br>
+                            <small>Future Institute of Engineering and Management, Kolkata</small></li>
+                        <li><span>2018 &middot; CGPA 8.1 / 10</span><br>Diploma, Electronics and Telecommunication<br>
+                            <small>Women's Polytechnic, Chandannagar</small></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">What I Do</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-pen-ruler"></i>
+                <h2>UX/UI Design</h2>
+                <p>From user flows and low-fidelity wireframes to polished, high-fidelity screens and prototypes in Figma.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h2>Mobile App Design</h2>
+                <p>Clear, friendly app journeys: onboarding, discovery, checkout and order tracking.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-display"></i>
+                <h2>Responsive Web</h2>
+                <p>Layouts that adapt across laptop, tablet and phone while keeping type, colour and components consistent.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-layer-group"></i>
+                <h2>Design Systems</h2>
+                <p>Reusable component sets and visual systems that keep designs consistent and easy to hand off.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="portfolio">
     <div class="container">
         <h1 class="sub-title">My Work</h1>
         <div class="work-list">
             <div class="work">
-                <img src="images/work2.jpg">
-                <div class="layer">
-                    <h3>Test Cases</h3>
-                    <p>Verious test cases code to verify 
-                       the work of that website with automation testing.</p>
-                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                <div class="work-cover cover-hearth"><i class="fa-solid fa-couch"></i><span>Hearth</span></div>
+                <div class="work-info">
+                    <h3>Hearth: Furniture &amp; Décor E-commerce App</h3>
+                    <p class="work-meta">UX/UI case study &middot; Mobile app + responsive web</p>
+                    <p>A shopping journey that answers the big doubts of buying furniture (will it fit, when will it arrive,
+                       who assembles it) with clear pricing, delivery dates by pincode and free assembly. Six app screens,
+                       three web pages and an earthy terracotta-and-sage design system.</p>
+                    <div class="work-links">
+                        <a href="https://www.figma.com/design/LYPtvZOINKnzU9fGMHkjzD/Hearth-%E2%80%94-Furniture---Decor-E-commerce-App--Case-Study-?node-id=0-1&p=f&t=HE55KnVoS5j1SeOA-0" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i> Figma</a>
+                        <a href="https://www.behance.net/gallery/259358751/Hearth-Furniture-dcor-e-commerceUXUI-Case-Study" target="_blank" rel="noopener"><i class="fa-brands fa-behance"></i> Case study</a>
+                    </div>
                 </div>
             </div>
             <div class="work">
-                <img src="images/work1.jpg">
-                <div class="layer">
-                    <h3>Databases</h3>
-                    <p>Make some databases and working on it.</p>
-                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                <div class="work-cover cover-wander"><i class="fa-solid fa-plane-departure"></i><span>Wander</span></div>
+                <div class="work-info">
+                    <h3>Wander: Travel Mobile App</h3>
+                    <p class="work-meta">Mobile app UI/UX design</p>
+                    <p>A destination-discovery app with onboarding, login, a personalised home with categories and
+                       destination cards, a destination detail page and settings.</p>
+                    <div class="work-links">
+                        <a href="https://www.figma.com/design/mVcwWhksWFPaSsge5iUgTC/Travel-Mobile-App?node-id=0-1&p=f&t=GvxtGJYZNsrWIZjI-0" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i> Figma</a>
+                        <a href="https://www.behance.net/gallery/256911177/Wander-Travel-Mobile-App-UIUX-Case-Study" target="_blank" rel="noopener"><i class="fa-brands fa-behance"></i> Case study</a>
+                    </div>
                 </div>
             </div>
             <div class="work">
-                <img src="images/work3.png">
-                <div class="layer">
-                    <h3>Web Page</h3>
-                    <p>Designing web page using html, css, javascript</p>
-                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                <div class="work-cover cover-sip"><i class="fa-solid fa-lemon"></i><span>Sip &amp; Glow</span></div>
+                <div class="work-info">
+                    <h3>Sip &amp; Glow: Juice Center Website</h3>
+                    <p class="work-meta">Responsive web design &middot; Desktop, tablet and mobile</p>
+                    <p>A bright, appetising brand site for a juice bar with Home, Why Choose Us, Menu and Contact pages,
+                       adapted across laptop, iPad and iPhone breakpoints.</p>
+                    <div class="work-links">
+                        <a href="https://www.figma.com/design/c89bSTGybCAjcnZLquMSVi/Juice-center?node-id=0-1&t=Ojlvx6UKnl5GSw4d-0" target="_blank" rel="noopener"><i class="fa-brands fa-figma"></i> Figma</a>
+                        <a href="https://www.behance.net/gallery/258689379/Sip-Glow-Juice-Center-Website-UIUX-Design" target="_blank" rel="noopener"><i class="fa-brands fa-behance"></i> Case study</a>
+                    </div>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work3.png" class="work-cover" alt="Portfolio website illustration">
+                <div class="work-info">
+                    <h3>Portfolio Website</h3>
+                    <p class="work-meta">HTML, CSS</p>
+                    <p>This site: a responsive personal portfolio with a clean layout and intuitive navigation,
+                       designed and built by hand.</p>
+                    <div class="work-links">
+                        <a href="https://github.com/ANKITA-FIEM/My-Portfolio" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -129,28 +179,32 @@
         <div class="row">
             <div class="contact-center">
                 <h1 class="sub-title">Contact Me</h1>
-                <p><i class="fa-solid fa-envelope"></i>abhattacharjee056@gmail.com</p>
-                <p><i class="fa-solid fa-phone-volume"></i>+91 9270554075 | 8622941145</p>
+                <p><i class="fa-solid fa-envelope"></i><a href="mailto:abhattacharjee056@gmail.com">abhattacharjee056@gmail.com</a></p>
+                <p><i class="fa-solid fa-phone-volume"></i><a href="tel:+918622941145">+91 86229 41145</a></p>
+                <p><i class="fa-solid fa-location-dot"></i>Bangalore, India</p>
                 <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/ankita-bhattacharjee-593219262/"><i class="fa-brands fa-square-linkedin"></i></a>
-                    <a href="https://github.com/ANKITA-FIEM"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.instagram.com/the__black_rose_/"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://www.facebook.com/ankita.bhattacharjee.567058"><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="https://www.linkedin.com/in/ankita-bhattacharjee-593219262/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.behance.net/ankitabhattac10" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+                    <a href="https://github.com/ANKITA-FIEM" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                 </div>
-                <a href="images/My Resume (1).pdf" download class="btn btn2">Resume</a>
+                <a href="images/Ankita-Bhattacharjee-UIUX-Resume.pdf" download class="btn btn2">Download Resume</a>
             </div>
         </div>
     </div>
+    <div class="copyright">
+        <p>&copy; 2026 Ankita Bhattacharjee &middot; Designed and built with HTML &amp; CSS</p>
+    </div>
 </div>
+
 <script>
     var tablinks = document.getElementsByClassName("tab_links");
     var tabcontents = document.getElementsByClassName("tab-contents");
 
     function opentab(tabname){
-        for(tablink of tablinks){
+        for (var tablink of tablinks){
             tablink.classList.remove("active-links");
         }
-        for(tabcontent of tabcontents){
+        for (var tabcontent of tabcontents){
             tabcontent.classList.remove("active-tab");
         }
         event.currentTarget.classList.add("active-links");
